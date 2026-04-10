@@ -96,9 +96,13 @@ private string username = string.Empty;
         } //end of else
 
 
-
-
     }//end of method
 
-}//end of class
+        public string getName()
+        { //start of method
+            //return the username to be used in the chats class
+            return username;
+        } //end of method
+
+    }//end of class
 }//end of namespa
