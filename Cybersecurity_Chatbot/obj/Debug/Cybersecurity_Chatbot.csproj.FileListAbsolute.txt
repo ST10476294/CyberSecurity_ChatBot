@@ -1,0 +1,8 @@
+C:\Users\Student\Downloads\cyber_security_chat_bot\Cybersecurity_Chatbot\obj\Debug\Cybersecurity_Chatbot.csproj.AssemblyReference.cache
+C:\Users\Student\Downloads\cyber_security_chat_bot\Cybersecurity_Chatbot\obj\Debug\Cybersecurity_Chatbot.csproj.CoreCompileInputs.cache
+C:\Users\Student\Downloads\cyber_security_chat_bot\Cybersecurity_Chatbot\bin\Debug\Cybersecurity_Chatbot.exe.config
+C:\Users\Student\Downloads\cyber_security_chat_bot\Cybersecurity_Chatbot\bin\Debug\Cybersecurity_Chatbot.exe
+C:\Users\Student\Downloads\cyber_security_chat_bot\Cybersecurity_Chatbot\bin\Debug\Cybersecurity_Chatbot.pdb
+C:\Users\Student\Downloads\cyber_security_chat_bot\Cybersecurity_Chatbot\obj\Debug\Cybersecurity_Chatbot.exe
+C:\Users\Student\Downloads\cyber_security_chat_bot\Cybersecurity_Chatbot\obj\Debug\Cybersecurity_Chatbot.pdb
+C:\Users\Student\Downloads\cyber_security_chat_bot\Cybersecurity_Chatbot\obj\Debug\Cybersecurity_Chatbot.exe.config

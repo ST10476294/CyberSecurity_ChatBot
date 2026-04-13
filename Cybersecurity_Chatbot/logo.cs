@@ -23,7 +23,7 @@ namespace Cybersecurity_Chatbot
             {//start of method
 
                 //replace bin and debug -> bin/Debug
-                string full_path = path_logo.Replace(@"\bin\Debug\", @"\logo.png");
+                string full_path = path_logo.Replace(@"\bin\Debug\", @"\logo.jpg");
 
                 //path of the logo [ where the logo is ]
                 string path = full_path;

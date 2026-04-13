@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Student\\Downloads\\cyber_security_chat_bot\\Cybersecurity_Chatbot\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6C0FE4D3-C1EE-4D5C-A2A0-898BBE6D04EA}|Cybersecurity_Chatbot.csproj|c:\\users\\student\\downloads\\cyber_security_chat_bot\\cybersecurity_chatbot\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C0FE4D3-C1EE-4D5C-A2A0-898BBE6D04EA}|Cybersecurity_Chatbot.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C0FE4D3-C1EE-4D5C-A2A0-898BBE6D04EA}|Cybersecurity_Chatbot.csproj|C:\\Users\\Student\\Downloads\\cyber_security_chat_bot\\Cybersecurity_Chatbot\\greet_and_name.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C0FE4D3-C1EE-4D5C-A2A0-898BBE6D04EA}|Cybersecurity_Chatbot.csproj|solutionrelative:greet_and_name.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C0FE4D3-C1EE-4D5C-A2A0-898BBE6D04EA}|Cybersecurity_Chatbot.csproj|C:\\Users\\Student\\Downloads\\cyber_security_chat_bot\\Cybersecurity_Chatbot\\greet_voice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C0FE4D3-C1EE-4D5C-A2A0-898BBE6D04EA}|Cybersecurity_Chatbot.csproj|solutionrelative:greet_voice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C0FE4D3-C1EE-4D5C-A2A0-898BBE6D04EA}|Cybersecurity_Chatbot.csproj|C:\\Users\\Student\\Downloads\\cyber_security_chat_bot\\Cybersecurity_Chatbot\\logo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C0FE4D3-C1EE-4D5C-A2A0-898BBE6D04EA}|Cybersecurity_Chatbot.csproj|solutionrelative:logo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "logo.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Downloads\\cyber_security_chat_bot\\Cybersecurity_Chatbot\\logo.cs",
+              "RelativeDocumentMoniker": "logo.cs",
+              "ToolTip": "C:\\Users\\Student\\Downloads\\cyber_security_chat_bot\\Cybersecurity_Chatbot\\logo.cs",
+              "RelativeToolTip": "logo.cs",
+              "ViewState": "AgIAAAsAAACAMTMzMzMKwBkAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T14:23:31.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "greet_voice.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Downloads\\cyber_security_chat_bot\\Cybersecurity_Chatbot\\greet_voice.cs",
+              "RelativeDocumentMoniker": "greet_voice.cs",
+              "ToolTip": "C:\\Users\\Student\\Downloads\\cyber_security_chat_bot\\Cybersecurity_Chatbot\\greet_voice.cs",
+              "RelativeToolTip": "greet_voice.cs",
+              "ViewState": "AgIAAAUAAADo//////8twAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T14:05:11.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "greet_and_name.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Downloads\\cyber_security_chat_bot\\Cybersecurity_Chatbot\\greet_and_name.cs",
+              "RelativeDocumentMoniker": "greet_and_name.cs",
+              "ToolTip": "C:\\Users\\Student\\Downloads\\cyber_security_chat_bot\\Cybersecurity_Chatbot\\greet_and_name.cs",
+              "RelativeToolTip": "greet_and_name.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T12:30:38.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Downloads\\cyber_security_chat_bot\\Cybersecurity_Chatbot\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Student\\Downloads\\cyber_security_chat_bot\\Cybersecurity_Chatbot\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T12:01:50.477Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
